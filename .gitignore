@@ -1,0 +1,7 @@
+__pycache__/
+*.aux
+*.log
+*.out
+.env
+historico.csv
+.venv/
