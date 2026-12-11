@@ -6,7 +6,7 @@ Ferramenta em Python que transforma **fotos ou PDFs escaneados de listas de exer
 
 ## O problema
 
-Na graduação em Engenharia de Controle e Automação (IFSP Suzano), as listas de exercícios chegam como foto do quadro, folha impressa ou PDF escaneado. Para estudar com material organizado, eu digitava cada enunciado em LaTeX à mão, com fórmulas, unidades e itens a), b), c). Uma lista de 10 exercícios levava cerca de **[XX] minutos**.
+Na graduação em Engenharia de Controle e Automação (IFSP Suzano), as listas de exercícios chegam como foto do quadro, folha impressa ou PDF escaneado. Para estudar com material organizado, eu digitava cada enunciado em LaTeX à mão, com fórmulas, unidades e itens a), b), c). Passar uma lista para o LaTeX levava cerca de **1 hora**.
 
 ## A solução
 
@@ -26,12 +26,11 @@ foto/PDF  ──►  correção de rotação e tamanho  ──►  IA lê a pág
 
 ## Resultados
 
-| | Antes (manual) | Com a ferramenta |
+| | Antes (à mão) | Com o Fotex |
 |---|---|---|
-| Lista de 10 exercícios | [XX] min | [YY] min (incluindo revisão) |
-| Trechos para corrigir | — | [N] em média por lista |
+| Passar uma lista de exercícios para LaTeX | cerca de 1 h | menos de 5 min |
 
-*(Números medidos com o `historico.csv` nas listas de [disciplinas].)*
+**Mais de 90% menos tempo** por lista: o que levava uma hora de digitação agora leva alguns minutos.
 
 ## Decisões técnicas e problemas resolvidos
 
