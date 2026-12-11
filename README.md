@@ -6,7 +6,7 @@ Ferramenta em Python que transforma **fotos ou PDFs escaneados de listas de exer
 
 ## O problema
 
-No curso Técnico em Automação Industrial (IFSP), as listas de exercícios chegam como foto do quadro, folha impressa ou PDF escaneado. Para estudar com material organizado, eu digitava cada enunciado em LaTeX à mão, com fórmulas, unidades e itens a), b), c). Uma lista de 10 exercícios levava cerca de **[XX] minutos**.
+Na graduação em Engenharia de Controle e Automação (IFSP Suzano), as listas de exercícios chegam como foto do quadro, folha impressa ou PDF escaneado. Para estudar com material organizado, eu digitava cada enunciado em LaTeX à mão, com fórmulas, unidades e itens a), b), c). Uma lista de 10 exercícios levava cerca de **[XX] minutos**.
 
 ## A solução
 
@@ -97,3 +97,8 @@ Sem LaTeX instalado, é só abrir o `.tex` no [Overleaf](https://www.overleaf.co
 ## Tecnologias
 
 Python · API do Gemini (Google) e API do Claude (Anthropic), com visão · Pillow · PyMuPDF · LaTeX
+
+
+## Autora
+
+**Luísa Callegari**, estudante de Engenharia de Controle e Automação no IFSP Suzano · [LinkedIn](https://www.linkedin.com/in/lu%C3%ADsa-callegari)
